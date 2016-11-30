@@ -1,4 +1,4 @@
-# Projects
+# Modules
 
 ### POM
 * [Home](https://github.com/Viascom/groundwork/wiki/GroundWork---POM)
