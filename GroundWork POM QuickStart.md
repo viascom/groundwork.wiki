@@ -1,4 +1,4 @@
-# Installation
+## Installation
 
 Just add the GroundWork-POM as parent to your POM
 
@@ -9,5 +9,3 @@ Just add the GroundWork-POM as parent to your POM
     <version>1.1-SNAPSHOT</version>
 </parent>
 ```
-
-#
