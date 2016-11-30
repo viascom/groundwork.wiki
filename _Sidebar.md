@@ -13,7 +13,7 @@
 
 ### RESTClient
 * [Home](https://github.com/Viascom/groundwork/wiki/GroundWork-RESTClient)
-* [Quick-Start](https://github.com/Viascom/groundwork/wiki/GroundWork-RESTClient-Quick-Start)
+* [Quick-Start](https://github.com/Viascom/groundwork/wiki/GroundWork-RESTClient-QuickStart)
 * [SimpleRequests](https://github.com/Viascom/groundwork/wiki/GroundWork-RESTClient-SimpleRequests)
 * [Filters](https://github.com/Viascom/groundwork/wiki/GroundWork-RESTClient-Filters)
 * [App Architecture](https://github.com/Viascom/groundwork/wiki/GroundWork-RESTClient-App-Architecture)
