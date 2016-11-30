@@ -3,7 +3,7 @@
 ### POM
 * [Home](https://github.com/Viascom/groundwork/wiki/GroundWork-POM)
 * [Quick-Start](https://github.com/Viascom/groundwork/wiki/GroundWork-POM-QuickStart)
-* [Profiles](https://github.com/Viascom/groundwork/wiki/GroundWork-POM)
+* [Profiles](https://github.com/Viascom/groundwork/wiki/GroundWork-POM-Profiles)
 * [DependencyMnagement](https://github.com/Viascom/groundwork/wiki/GroundWork-POM)
 
 ### Service-Result
