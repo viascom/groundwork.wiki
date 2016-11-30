@@ -1,8 +1,10 @@
 The RESTClient / RESTClient-http module provides an easy way to call REST endpoints. It is part of the GroundWork Project by Viascom.
 
 ## Versions
-[![release](https://img.shields.io/badge/release-no_version-lightgray.svg)](https://github.com/Viascom/groundwork/tree/master/service-result)
-[![develop](https://img.shields.io/badge/develop-v1.1--SNAPSHOT-red.svg)](https://github.com/Viascom/groundwork/tree/service-result-develop/service-result)
+[![release](https://img.shields.io/badge/API_release-no_version-lightgray.svg)](https://github.com/Viascom/groundwork/tree/master/restclient)
+[![develop](https://img.shields.io/badge/API_develop-v1.1--SNAPSHOT-red.svg)](https://github.com/Viascom/groundwork/tree/restclient-develop/restclient)
+[![release](https://img.shields.io/badge/HTTP_release-no_version-lightgray.svg)](https://github.com/Viascom/groundwork/tree/master/restclient)
+[![develop](https://img.shields.io/badge/HTTP_develop-v1.1--SNAPSHOT-red.svg)](https://github.com/Viascom/groundwork/tree/restclient-develop/restclient-http)
 
 ## Last Updates
 * Added filter functions
