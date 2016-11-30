@@ -5,4 +5,4 @@ The POM module provides a parent pom which is also use in the GroundWork Project
 [![develop](https://img.shields.io/badge/develop-v1.1--SNAPSHOT-red.svg)](https://github.com/Viascom/groundwork/tree/pom-develop/pom)
 
 ## Last Updates
-* Added profile `executable-jar` for creating a executable jar during the build process
+* Added profile `executable-jar` for creating an executable jar during the build process
