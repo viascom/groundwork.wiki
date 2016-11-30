@@ -9,4 +9,4 @@ The RESTClient / RESTClient-http module provides an easy way to call REST endpoi
 [![develop](https://img.shields.io/badge/JAX--RS_develop-v1.0--SNAPSHOT-red.svg)](https://github.com/Viascom/groundwork/tree/restclient-develop/restclient-jax-rs)
 
 ## Last Updates
-* Added filter functions
+* Added filter functions in API and HTTP
