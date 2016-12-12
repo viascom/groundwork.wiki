@@ -127,6 +127,21 @@ System.out.println(responseUser.getUsername());
 
 ***
 
+### GET-Request read image
+```java
+FoxHttpRequest foxHttpRequest = new FoxHttpRequest();
+foxHttpRequest.setRequestType(RequestType.GET);
+foxHttpRequest.setUrl(new URL("http://httpbin.org/image/png"));
+FoxHttpResponse foxHttpResponse = foxHttpRequest.execute();
+
+final Path destination = Paths.get("/path/to/the/image/location/FoxHttp.png");
+try (final InputStream in = foxHttpResponse.getInputStreamBody()) {
+    Files.copy(in, destination);
+}
+```
+
+***
+
 ### Builder GET-Request
 ```java
 FoxHttpResponse foxHttpResponse = new FoxHttpRequestBuilder("http://httpbin.org/get").build().execute();
