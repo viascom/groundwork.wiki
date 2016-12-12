@@ -48,7 +48,7 @@ System.out.println(response.getStringBody());
 FoxHttpRequestBody requestBody = new RequestStringBody("Request-Body", ContentType.DEFAULT_TEXT);
 
 FoxHttpRequest foxHttpRequest = new FoxHttpRequest();
-foxHttpRequest.setUrl(new URL("http://httpbin.org/get"));
+foxHttpRequest.setUrl(new URL("http://httpbin.org/post"));
 foxHttpRequest.setRequestType(RequestType.POST);
 foxHttpRequest.setRequestBody(requestBody);
 FoxHttpResponse response = foxHttpRequest.execute();
