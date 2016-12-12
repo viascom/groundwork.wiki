@@ -89,6 +89,44 @@ System.out.println(response.getStringBody());
 
 ***
 
+### POST-Request with Object body and Object response
+
+User-Object (_uses Project Lombok_)
+```java
+@Data
+public class User implements Serializable {
+    private String username = "foxhttp@viascom.ch";
+    private String firstname = "Fox";
+    private String lastname = "Http";
+}
+```
+
+Request
+```java
+User user = new User();
+
+FoxHttpClient foxHttpClient = new FoxHttpClient();
+//Use built-in Gson-Parser to serialize the request object as json
+foxHttpClient.setFoxHttpRequestParser(new GsonParser());
+//Use built-in Gson-Parser to deserialize the response object from json
+foxHttpClient.setFoxHttpResponseParser(new GsonParser());
+
+FoxHttpRequestBody requestBody = new RequestObjectBody(user);
+
+FoxHttpRequest<User> foxHttpRequest = new FoxHttpRequest<>(foxHttpClient);
+foxHttpRequest.setUrl(new URL("http://httpbin.org/post"));
+foxHttpRequest.setRequestType(RequestType.POST);
+foxHttpRequest.setRequestBody(requestBody);
+FoxHttpResponse<User> response = foxHttpRequest.execute();
+
+//Use the function getParsedBody() to the response as object
+User responseUser = response.getParsedBody(User.class);
+
+System.out.println(responseUser.getUsername());
+```
+
+***
+
 ### Builder GET-Request
 ```java
 FoxHttpResponse foxHttpResponse = new FoxHttpRequestBuilder("http://httpbin.org/get").build().execute();
@@ -105,4 +143,3 @@ FoxHttpResponse foxHttpResponse = new FoxHttpRequestBuilder("http://httpbin.org/
         .execute();
 System.out.println(foxHttpResponse.getStringBody());
 ```
-
