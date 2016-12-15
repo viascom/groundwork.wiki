@@ -1,5 +1,9 @@
 # Modules
 
+### FoxHttp
+*Coming Soon*
+* [Examples](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples)
+
 ### POM
 * [Home](https://github.com/Viascom/groundwork/wiki/GroundWork-POM)
 * [Quick-Start](https://github.com/Viascom/groundwork/wiki/GroundWork-POM-QuickStart)
