@@ -7,3 +7,4 @@ The FoxHttp provides a fast and easy http client for java and android. It is par
 [![develop](https://img.shields.io/badge/develop-cooming soon-lightgray.svg)](https://github.com/Viascom/groundwork/tree/foxhttp-develop/pom)
 
 ## Last Updates
+* Wildcards in FoxHttpAuthorizationScope
