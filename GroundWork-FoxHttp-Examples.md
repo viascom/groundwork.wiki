@@ -44,6 +44,7 @@ System.out.println(response.getStringBody());
 ***
 
 ### GET-Request with BasicAuth
+_The FoxHttpAuthorizationScope in this example contains wildcards (*), so it matches http and https as well as every addition after basic-auth/_
 ```java
 FoxHttpClient foxHttpClient = new FoxHttpClient();
 BasicAuthAuthorization basicAuthAuthorization = new BasicAuthAuthorization("user", "passwd");
