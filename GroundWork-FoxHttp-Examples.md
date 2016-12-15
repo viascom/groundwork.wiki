@@ -48,7 +48,9 @@ System.out.println(response.getStringBody());
 FoxHttpClient foxHttpClient = new FoxHttpClient();
 BasicAuthAuthorization basicAuthAuthorization = new BasicAuthAuthorization("user", "passwd");
 FoxHttpAuthorizationScope foxHttpAuthorizationScope = FoxHttpAuthorizationScope.create("*://httpbin.org/basic-auth/*", RequestType.GET);
+
 foxHttpClient.getFoxHttpAuthorizationStrategy().addAuthorization(foxHttpAuthorizationScope, basicAuthAuthorization);
+
 FoxHttpRequest foxHttpRequest = new FoxHttpRequest(foxHttpClient);
 foxHttpRequest.setUrl(new URL("http://httpbin.org/basic-auth/user/passwd"));
 FoxHttpResponse response = foxHttpRequest.execute();
