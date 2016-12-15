@@ -6,7 +6,7 @@
 FoxHttpRequest foxHttpRequest = new FoxHttpRequest();
 foxHttpRequest.setUrl(new URL("http://httpbin.org/get"));
 FoxHttpResponse response = foxHttpRequest.execute();
-System.out.println(response.getResponseDebugOutString(true));
+System.out.println(response.toString(true));
 ```
 
 ***
