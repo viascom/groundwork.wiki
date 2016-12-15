@@ -43,6 +43,20 @@ System.out.println(response.getStringBody());
 
 ***
 
+### GET-Request with BasicAuth
+```java
+FoxHttpClient foxHttpClient = new FoxHttpClient();
+BasicAuthAuthorization basicAuthAuthorization = new BasicAuthAuthorization("user", "passwd");
+FoxHttpAuthorizationScope foxHttpAuthorizationScope = FoxHttpAuthorizationScope.create("*://httpbin.org/basic-auth/*", RequestType.GET);
+foxHttpClient.getFoxHttpAuthorizationStrategy().addAuthorization(foxHttpAuthorizationScope, basicAuthAuthorization);
+FoxHttpRequest foxHttpRequest = new FoxHttpRequest(foxHttpClient);
+foxHttpRequest.setUrl(new URL("http://httpbin.org/basic-auth/user/passwd"));
+FoxHttpResponse response = foxHttpRequest.execute();
+System.out.println(response.getStringBody());
+```
+
+***
+
 ### POST-Request with String body
 ```java
 FoxHttpRequestBody requestBody = new RequestStringBody("Request-Body", ContentType.DEFAULT_TEXT);
