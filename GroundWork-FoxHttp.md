@@ -10,7 +10,7 @@ The FoxHttp provides a fast and easy http client for java and android. It is par
 * HTTP / HTTPS method support
 * GET, POST, PUT, DELETE, OPTIONS, HEAD, TRACE request support
 * Builders for fast and easy request execution
-* Automatic request and response parsing (gson / XStream)
+* Automatic request and response parsing
 * Integrated Object, URL-Encoded & Multipart-Body support
 * Custom and predefined interceptors
 * Powerful authorization strategy
@@ -20,6 +20,7 @@ The FoxHttp provides a fast and easy http client for java and android. It is par
 * Android support
 * GroundWork ServiceResult support
 * Faster than other HttpClient-Frameworks (such as httpComponents,okhttp)
+* Gson and XStream support
 
 
 ## Last Updates
