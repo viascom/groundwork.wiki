@@ -14,7 +14,7 @@ The FoxHttp provides a fast and easy http client for java and android. It is par
 * Integrated Object, URL-Encoded & Multipart-Body support
 * Custom and predefined interceptors
 * Powerful authorization strategy
-* Fully customizable cookie store 
+* Fully customizable cookie store and _cache strategy (coming soon)_
 * Host and SSL trust strategy
 * Easy proxy strategy
 * Android support
