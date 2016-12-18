@@ -2,6 +2,7 @@
 
 ### FoxHttp
 * [Home](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp)
+* [Quick-Start](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-QuickStart)
 * [Examples](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples)
 
 ### POM
