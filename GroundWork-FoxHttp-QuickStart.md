@@ -11,5 +11,12 @@
 
 #### gradle
 ```
+compile 'ch.viascom.groundwork:foxhttp:1.0-SNAPSHOT'
+```
+
+### How to use
+
+#### Get-Request with FoxHttp
+```java
 
 ```
