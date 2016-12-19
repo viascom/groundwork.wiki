@@ -28,8 +28,8 @@ The following list should give a idea which interceptor is used for what.
 * Change already set headers.
 
 #### RequestBodyInterceptor
-* Encrypt the serialized body (an example of a symple [XOR-Interceptor](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#interceptor-xor-encrypt-body)).
-* Calculate a checksume of the serialized body.
+* Encrypt the serialized body (an example of a simple [XOR-Interceptor](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#interceptor-xor-encrypt-body)).
+* Calculate a checksum of the serialized body.
 
 #### ResponseCodeInterceptor
 * Throw an exception if the response code is 500.
