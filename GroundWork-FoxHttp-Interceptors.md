@@ -14,7 +14,8 @@ FoxHttp knows 6 different interceptors:
 ### How do I use a interceptor?
 Every interceptor has a `public void onIntercept(InterceptorContext context) throws FoxHttpException;` method. 
 The `InterceptorContext` depends on the used interceptor. The context is use to read and write from the request/response.<br/><br/>
-All interceptors are stored in the FoxHttpClient. They can be added easy by the `registerFoxHttpInterceptor` method in the FoxHttpClientBuilder.
+All interceptors are stored in the FoxHttpClient. They can be added easy by the `registerFoxHttpInterceptor` method in the FoxHttpClientBuilder.<br/>
+Every interceptor has a weight which is used to define the execute order. The lowest number is executed first.
 
 ### Which interceptor should I use for what?
 The following list should give a idea which interceptor is used for what.
