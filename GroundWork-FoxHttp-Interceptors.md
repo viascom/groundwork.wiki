@@ -25,6 +25,7 @@ The following list should give a idea which interceptor is used for what.
 
 #### RequestHeaderInterceptor
 * Set a product specific header.
+* Change already set headers.
 
 #### RequestBodyInterceptor
 * Encrypt the serialized body (an example of a symple [XOR-Interceptor](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#interceptor-xor-encrypt-body)).
