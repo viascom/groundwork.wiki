@@ -4,7 +4,8 @@ The FoxHttp provides a fast and easy http client for java and android. It is par
 
 [![release](https://img.shields.io/badge/release-cooming soon-lightgray.svg)](https://github.com/Viascom/groundwork/tree/master)
 [![develop](https://img.shields.io/badge/develop-cooming soon-lightgray.svg)](https://github.com/Viascom/groundwork/tree/foxhttp-develop)
-[![coverage](https://img.shields.io/badge/test--coverage-80%25-brightgreen.svg)](https://github.com/Viascom/groundwork/tree/foxhttp-develop)<br/>
+[![coverage](https://img.shields.io/badge/test--coverage-80%25-brightgreen.svg)](https://github.com/Viascom/groundwork/tree/foxhttp-develop)
+[![Snap CI branch](https://img.shields.io/snap-ci/Viascom/groundwork/foxhttp-develop.svg)]()<br/>
 [![get](https://img.shields.io/badge/GET--Request-35.4 ms-brightgreen.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#get-request)
 [![post](https://img.shields.io/badge/POST--Request-47.3 ms-brightgreen.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#post-request-with-string-body)
 [![Basic-Auth](https://img.shields.io/badge/BasicAuth--Request-43.4 ms-brightgreen.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#get-request-with-basicauth)
