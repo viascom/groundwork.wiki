@@ -3,6 +3,7 @@
 ### FoxHttp
 * [Home](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp)
 * [Quick-Start](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-QuickStart)
+* [Request](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Request)
 * [Interceptors](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Interceptors)
 * [Examples](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples)
 
