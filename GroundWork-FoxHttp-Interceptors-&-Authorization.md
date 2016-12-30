@@ -1,3 +1,7 @@
+# Authorization
+
+
+# Interceptors
 ## What are interceptors?
 Interceptors are use to execute code at a specific point during a request.<br/>
 FoxHttp knows 6 different interceptors:
