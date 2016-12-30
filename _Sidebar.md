@@ -4,7 +4,7 @@
 * [Home](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp)
 * [Quick-Start](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-QuickStart)
 * [Request](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Request)
-* [Interceptors & Authorization](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Interceptors)
+* [Interceptors & Authorization](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Interceptors-&-Authorization)
 * [Examples](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples)
 
 ### POM
