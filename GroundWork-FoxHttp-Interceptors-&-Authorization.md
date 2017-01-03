@@ -1,5 +1,16 @@
 # Authorization
+## What is an authorization?
+Authorizations are used to authorize a client to a server. Every authorization has scope in which it will be executed. A scope is defined by the url and request type. If you use the `DefaultAuthorizationStrategy` you can also use placeholders (*) in you url. One scope can have none, one or more authorizations.
 
+### Where will an authorization be executed?
+An authorization gets executed after the url has been processed an the headers and query parameters are set (right after the RequestHeaderInterceptor).
+
+### What authorizations do already exist?
+* BasicAuthAuthorization (example of [BasicAuth](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#get-request-with-basicauth))
+* BearerTokenAuthorization 
+
+### When should I use an interceptor instead of an authorization?
+Because an authorization gets executed after the url, headers and query parameters has been set it is not possible to change the query parameters based on the `FoxHttpRequestQuery`. So if you want to change url or query parameters it is recommended to use the RequestInterceptor.
 
 # Interceptors
 ## What are interceptors?
