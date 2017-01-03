@@ -14,6 +14,26 @@
 compile 'ch.viascom.groundwork:foxhttp:1.0-SNAPSHOT'
 ```
 
+#### Android
+If you use FoxHttp in android make sure you have the jack option enabled. This is needed, because FoxHttp uses Java 8.
+
+```
+android {
+    ...
+    defaultConfig {
+        ...
+        jackOptions {
+            enabled true
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_1_8
+        targetCompatibility JavaVersion.VERSION_1_8
+    }
+}
+```
+
 ### How to use
 
 #### Get-Request with FoxHttp
