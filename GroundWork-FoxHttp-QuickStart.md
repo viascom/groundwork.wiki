@@ -5,13 +5,13 @@
 <dependency>
     <groupId>ch.viascom.groundwork</groupId>
     <artifactId>foxhttp</artifactId>
-    <version>1.0-SNAPSHOT</version>
+    <version>1.1</version>
 </dependency>
 ```
 
 #### gradle
 ```
-compile 'ch.viascom.groundwork:foxhttp:1.0-SNAPSHOT'
+compile 'ch.viascom.groundwork:foxhttp:1.1'
 ```
 
 #### Android
