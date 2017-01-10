@@ -1,6 +1,6 @@
 # Authorization
 ## What is an authorization?
-Authorizations are used to authorize a client to a server. Every authorization has a scope in which it will be executed. A scope is defined by the url and request type. If you use the `DefaultAuthorizationStrategy` you can also use placeholders (*) in your url. One scope can have none, one or more authorizations.
+Authorizations are used to authorize a client to a server. Every authorization has a scope in which it will be executed. A scope is defined by the url and request type. If you use the `DefaultAuthorizationStrategy` you can also use placeholders (*) in your url. One scope can have none, one or many authorizations.
 
 ### Where will an authorization be executed?
 An authorization gets executed after the url has been processed an the headers and query parameters are set (right after the RequestHeaderInterceptor).
@@ -10,11 +10,11 @@ An authorization gets executed after the url has been processed an the headers a
 * BearerTokenAuthorization 
 
 ### When should I use an interceptor instead of an authorization?
-Because an authorization gets executed after the url, headers and query parameters has been set it is not possible to change the query parameters based on the `FoxHttpRequestQuery`. So if you want to change url or query parameters it is recommended to use the RequestInterceptor.
+Because an authorization gets executed after the url, headers and query parameters has been set it is not possible to change the query parameters based on the `FoxHttpRequestQuery`. So if you want to change thr url or query parameters it is recommended to use the RequestInterceptor.
 
 # Interceptors
 ## What are interceptors?
-Interceptors are use to execute code at a specific point during a request.<br/>
+Interceptors are used to execute code at a specific point during a request.<br/>
 FoxHttp knows 6 different interceptors:
 * RequestInterceptor
 * RequestHeaderInterceptor
@@ -26,14 +26,14 @@ FoxHttp knows 6 different interceptors:
 ### Where are these points?
 ![Interceptor-Image](https://raw.githubusercontent.com/wiki/Viascom/groundwork/Interceptors.png)
 
-### How do I use a interceptor?
+### How do I use an interceptor?
 Every interceptor has a `public void onIntercept(InterceptorContext context) throws FoxHttpException;` method. 
-The `InterceptorContext` depends on the used interceptor. The context is use to read and write from the request/response.<br/><br/>
-All interceptors are stored in the FoxHttpClient. They can be added easy by the `registerFoxHttpInterceptor` method in the FoxHttpClientBuilder.<br/>
-Every interceptor has a weight which is used to define the execute order. The lowest number is executed first.
+The `InterceptorContext` depends on the used interceptor. The context is used to read and write from the request/response.<br/><br/>
+All interceptors are stored in the FoxHttpClient. They can be added easily by the `registerFoxHttpInterceptor` method in the FoxHttpClientBuilder.<br/>
+Every interceptor has a weight property which is used to define the order of the execution. The lowest number is executed first.
 
 ### Which interceptor should I use for what?
-The following list should give a idea which interceptor is used for what.
+The following list should give you an idea which interceptor is used for what.
 
 #### RequestInterceptor
 * Set a global query parameter.
