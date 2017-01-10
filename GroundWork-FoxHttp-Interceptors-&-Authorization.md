@@ -1,6 +1,6 @@
 # Authorization
 ## What is an authorization?
-Authorizations are used to authorize a client to a server. Every authorization has scope in which it will be executed. A scope is defined by the url and request type. If you use the `DefaultAuthorizationStrategy` you can also use placeholders (*) in you url. One scope can have none, one or more authorizations.
+Authorizations are used to authorize a client to a server. Every authorization has a scope in which it will be executed. A scope is defined by the url and request type. If you use the `DefaultAuthorizationStrategy` you can also use placeholders (*) in you url. One scope can have none, one or more authorizations.
 
 ### Where will an authorization be executed?
 An authorization gets executed after the url has been processed an the headers and query parameters are set (right after the RequestHeaderInterceptor).
