@@ -1,6 +1,6 @@
 ![FoxHttp-Logo](https://github.com/Viascom/groundwork/blob/develop/foxhttp/FoxHttp.png?raw=true)
 
-FoxHttp provides a fast and easy http client for Java and Android. It's part of the GroundWork Project by Viascom.
+**FoxHttp provides a fast and easy http client for Java and Android. It's part of the GroundWork Project by Viascom.**
 
 [![release](https://img.shields.io/badge/release-v1.1-brightgreen.svg)](https://github.com/Viascom/groundwork/tree/master)
 [![develop](https://img.shields.io/badge/develop-v1.1-brightgreen.svg)](https://github.com/Viascom/groundwork/tree/foxhttp-develop)<br/>
