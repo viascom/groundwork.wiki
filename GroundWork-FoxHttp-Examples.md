@@ -76,7 +76,7 @@ System.out.println(response.getStringBody());
 
 ### POST-Request with Object body
 
-User-Object (_uses Project Lombok_)
+User-Object (_uses [Project Lombok](https://projectlombok.org/features/index.html)_)
 ```java
 @Data
 public class User implements Serializable {
