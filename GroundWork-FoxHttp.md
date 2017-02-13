@@ -30,6 +30,7 @@ Request against httpbin which was installed on localhost:<br/>
 * GroundWork ServiceResult support
 * Faster than other HttpClient-Frameworks (such as httpComponents,okhttp)
 * Gson and XStream support
+* _OAuth2 support (coming soon v1.2)_
 * _Annotation application structure (coming soon v1.2)_
 * _URL placeholder support (coming soon v1.2)_
 * _Advanced cache strategy (coming soon)_
