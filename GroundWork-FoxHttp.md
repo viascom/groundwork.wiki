@@ -9,10 +9,10 @@
 [![Maven Central](https://img.shields.io/maven-central/v/ch.viascom.groundwork/foxhttp.svg)]()
 [![Bintray](https://img.shields.io/bintray/v/viascom/GroundWork/ch.viascom.groundwork%3Afoxhttp.svg)]()<br/><br/>
 Request against [httpbin](https://httpbin.org/) which was installed on localhost:<br/>
-[![get](https://img.shields.io/badge/GET--Request-35.4 ms-brightgreen.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#get-request)
-[![post](https://img.shields.io/badge/POST--Request-47.3 ms-brightgreen.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#post-request-with-string-body)
-[![Basic-Auth](https://img.shields.io/badge/BasicAuth--Request-43.4 ms-brightgreen.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#get-request-with-basicauth)
-[![Post-Parsing](https://img.shields.io/badge/POST--Parsing--Request-53.3 ms-green.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#post-request-with-object-body-and-object-response)
+[![get](https://img.shields.io/badge/GET--Request-30.1 ms-brightgreen.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#get-request)
+[![post](https://img.shields.io/badge/POST--Request-38.3 ms-brightgreen.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#post-request-with-string-body)
+[![Basic-Auth](https://img.shields.io/badge/BasicAuth--Request-38.9 ms-brightgreen.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#get-request-with-basicauth)
+[![Post-Parsing](https://img.shields.io/badge/POST--Parsing--Request-74.2 ms-green.svg)](https://github.com/Viascom/groundwork/wiki/GroundWork-FoxHttp-Examples#post-request-with-object-body-and-object-response)
 
 
 ## Functions
