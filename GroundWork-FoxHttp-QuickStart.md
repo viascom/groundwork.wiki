@@ -34,6 +34,30 @@ android {
 }
 ```
 
+If you are using proguard you have to add this to your **proguard-rules.pro** file:
+
+```
+-keep class ch.viascom.groundwork.** {
+    *;
+}
+```
+
+### How to use
+
+#### Get-Request with FoxHttp
+```java
+FoxHttpResponse foxHttpResponse = new FoxHttpRequestBuilder("http://httpbin.org/get").build().execute();
+System.out.println(foxHttpResponse.toString(true));
+```
+
+#### Post-Request with FoxHttp
+```java
+FoxHttpResponse foxHttpResponse = new FoxHttpRequestBuilder("http://httpbin.org/post", RequestType.POST)
+        .setRequestBody(new RequestStringBody("Request-Body", ContentType.DEFAULT_TEXT))
+        .build()
+        .execute();
+System.out.println(foxHttpResponse.toString(true));
+```
 ### How to use
 
 #### Get-Request with FoxHttp
